@@ -9,5 +9,4 @@ I'm a tech tinkerer from Brazil 🇧🇷 who likes making devices do things they
 - 🎵 Favorite artist: Juice WRLD 🕊️
 - 📫 How to reach me: [Website](https://brunintech.qzz.io) · [YouTube](https://www.youtube.com/@brunintechs) · [TikTok](https://www.tiktok.com/@brunintechs)
 - 🙋 About me: male, straight
-- 😄 Pronouns: He/Him
 - ⚡ Fun fact: I offer no hate to anyone, it's unfair to hate someone based on their gender, skin color, nationality, etc.
